@@ -1,0 +1,1 @@
+LOCAL_PATH := device/bq/k602
